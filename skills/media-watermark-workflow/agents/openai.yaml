@@ -1,0 +1,3 @@
+interface:
+  display_name: "媒體浮水印處理與重繪"
+  short_description: "處理圖片、動態貼圖與影片浮水印，保留原檔並驗證畫質、時序及音軌"
