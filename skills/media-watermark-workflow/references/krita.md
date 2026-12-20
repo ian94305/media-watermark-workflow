@@ -24,10 +24,10 @@ node scripts/krita-draw.cjs pose.json
 ## APNG 與影片
 
 ```sh
-python scripts/media.py extract original.png reference
-python scripts/media.py rebuild original.png C.png --frames edited --report C-check.json
-python scripts/media.py extract original.mp4 reference-video
-python scripts/media.py rebuild original.mp4 C.mp4 --frames edited-video --report movie-check.json
+python run.py extract original.png reference
+python run.py rebuild original.png C.png --frames edited --report C-check.json
+python run.py extract original.mp4 reference-video
+python run.py rebuild original.mp4 C.mp4 --frames edited-video --report movie-check.json
 ```
 
 extract 輸出從 000000.png 開始的全尺寸畫格。預留足夠磁碟空間，另建 edited 工作目錄，依原序放入同名的完成稿。重複姿勢僅須畫一次，依原本每格的字幕與裝飾分別合成。圖片序列中只放完整、連號、尺寸一致的 PNG，KRA 與預覽另存。逐格標出畫面內字幕區，未變動部分沿用原畫素。音訊與獨立字幕由原影片複製。

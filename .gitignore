@@ -12,3 +12,6 @@ work/
 *.zip
 *.mcp.json
 *.log
+!docs/original.png
+!docs/repaired.png
+.managed

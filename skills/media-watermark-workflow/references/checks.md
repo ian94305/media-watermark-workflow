@@ -29,7 +29,7 @@ remove-ai-watermarks video visible original.mp4 -o A.mp4
 ```
 
 ```sh
-python scripts/matrix.py original.png --A A.png --B B.png --C C.png --D D.png --evidence observations.json --report versions.json
+python run.py matrix original.png --A A.png --B B.png --C C.png --D D.png --evidence observations.json --report versions.json
 ```
 
 只列實際完成的版本。若提交未對應的雜湊，先查明是否誤用縮圖或其他版本。沒有紀錄時報告顯示 not_tested。不要以外部服務陰性結果證明人工作畫或推斷所有浮水印均已消失。
